@@ -59,17 +59,11 @@ MyApp lets users register, log in, and browse a curated gallery of photos fetche
 
 | Login | Register | Home (Gallery) |
 |:---:|:---:|:---:|
-| ![Login](assets/screenshots/login.png) | ![Register](assets/screenshots/register.png) | ![Home](assets/screenshots/home.png) |
+| <img src="assets/screenshots/login.jpeg" width="220" alt="Login Screen" /> | <img src="assets/screenshots/register.jpeg" width="220" alt="Register Screen" /> | <img src="assets/screenshots/home.jpeg" width="220" alt="Home Screen" /> |
 
-| Favorites | Profile | Image Details |
+| Search | Add / Image Detail | Logout |
 |:---:|:---:|:---:|
-| ![Favorites](assets/screenshots/favorites.png) | ![Profile](assets/screenshots/profile.png) | ![Image Details](assets/screenshots/image_details.png) |
-
-| Home Dark Mode | Profile Dark Mode |
-|:---:|:---:|
-| ![Home Dark](assets/screenshots/home_dark.png) | ![Profile Dark](assets/screenshots/profile_dark.png) |
-
-> **Note:** If images show as broken, follow the steps below to capture and save screenshots into `assets/screenshots/`.
+| <img src="assets/screenshots/search.jpeg" width="220" alt="Search Screen" /> | <img src="assets/screenshots/add.jpeg" width="220" alt="Add Screen" /> | <img src="assets/screenshots/logout.jpeg" width="220" alt="Logout Screen" /> |
 
 ---
 
@@ -112,16 +106,14 @@ npm run android
 
 | Screen | File Name to Use |
 |---|---|
-| Login screen | `login.png` |
-| Register screen | `register.png` |
-| Home / Gallery screen | `home.png` |
-| Favorites screen | `favorites.png` |
-| Profile screen | `profile.png` |
-| Image Details screen | `image_details.png` |
-| Home in dark mode | `home_dark.png` |
-| Profile in dark mode | `profile_dark.png` |
+| Login screen | `login.jpeg` |
+| Register screen | `register.jpeg` |
+| Home / Gallery screen | `home.jpeg` |
+| Search screen | `search.jpeg` |
+| Add / Image Detail screen | `add.jpeg` |
+| Logout screen | `logout.jpeg` |
 
-**Step 6** — Copy/move the renamed `.png` files into:
+**Step 6** — Copy/move the renamed `.jpeg` files into:
 ```
 c:\Users\IndiaN\Desktop\assi\MyApp\assets\screenshots\
 ```
@@ -174,28 +166,22 @@ adb devices
 
 ```bash
 # Login Screen
-adb exec-out screencap -p > assets/screenshots/login.png
+adb exec-out screencap -p > assets/screenshots/login.jpeg
 
 # Register Screen
-adb exec-out screencap -p > assets/screenshots/register.png
+adb exec-out screencap -p > assets/screenshots/register.jpeg
 
 # Home Screen
-adb exec-out screencap -p > assets/screenshots/home.png
+adb exec-out screencap -p > assets/screenshots/home.jpeg
 
-# Favorites Screen
-adb exec-out screencap -p > assets/screenshots/favorites.png
+# Search Screen
+adb exec-out screencap -p > assets/screenshots/search.jpeg
 
-# Profile Screen
-adb exec-out screencap -p > assets/screenshots/profile.png
+# Add / Image Detail Screen
+adb exec-out screencap -p > assets/screenshots/add.jpeg
 
-# Image Details Screen
-adb exec-out screencap -p > assets/screenshots/image_details.png
-
-# Home Dark Mode
-adb exec-out screencap -p > assets/screenshots/home_dark.png
-
-# Profile Dark Mode
-adb exec-out screencap -p > assets/screenshots/profile_dark.png
+# Logout Screen
+adb exec-out screencap -p > assets/screenshots/logout.jpeg
 ```
 
 > Run each command **after** navigating to that screen on the device/emulator.
@@ -206,29 +192,27 @@ adb exec-out screencap -p > assets/screenshots/profile_dark.png
 
 Once all `.png` files are saved in `assets/screenshots/`, the images in the [Screenshots section above](#screenshots) will automatically display correctly on GitHub or any Markdown viewer.
 
-**Verify your folder looks like this:**
+**Your folder currently looks like this:**
 ```
 assets/
 └── screenshots/
-    ├── login.png
-    ├── register.png
-    ├── home.png
-    ├── favorites.png
-    ├── profile.png
-    ├── image_details.png
-    ├── home_dark.png
-    └── profile_dark.png
+    ├── login.jpeg
+    ├── register.jpeg
+    ├── home.jpeg
+    ├── search.jpeg
+    ├── add.jpeg
+    └── logout.jpeg
 ```
 
 **Markdown syntax used** (for reference):
 ```markdown
-![Login](assets/screenshots/login.png)
-![Home](assets/screenshots/home.png)
+![Login](assets/screenshots/login.jpeg)
+![Home](assets/screenshots/home.jpeg)
 ```
 
 **To resize images in README** (optional, for consistent table layout):
 ```markdown
-<img src="assets/screenshots/login.png" width="250" alt="Login Screen" />
+<img src="assets/screenshots/login.jpeg" width="250" alt="Login Screen" />
 ```
 
 ---
